@@ -1,0 +1,35 @@
+{
+  "log_dir": "logs",
+  "processes": [
+    {
+      "name": "Exemple Sleep 10",
+      "cmd": "/bin/sleep",
+      "args": [
+        "10"
+      ],
+      "cwd": null,
+      "env": {},
+      "autostart": false,
+      "autorestart_on_crash": false,
+      "restart_on_change": false,
+      "watch_files": [],
+      "shell": false,
+      "stop_timeout": 8
+    },
+    {
+      "name": "TEst2",
+      "cmd": "sleep",
+      "args": [
+        "20"
+      ],
+      "cwd": null,
+      "env": {},
+      "autostart": false,
+      "autorestart_on_crash": false,
+      "restart_on_change": false,
+      "watch_files": [],
+      "shell": false,
+      "stop_timeout": 8
+    }
+  ]
+}
