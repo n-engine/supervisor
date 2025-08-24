@@ -17,7 +17,7 @@ surveiller des scripts/binaries. ✨
 ```bash
 git clone https://github.com/ton_pseudo/supervisor-gui.git
 cd supervisor-gui
-pip install -r requirements.txt  # (vide, juste Python >=3.8 requis)
+sudo apt-get install python3-tk  # (Python >=3.8 requis)
 ```
 
 ## Utilisation
